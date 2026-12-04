@@ -1,5 +1,5 @@
 {
-  "bankroll": 3742.97,
+  "bankroll": 3818.82,
   "initial_bankroll": 10000.0,
   "open_positions": [
     {
@@ -1103,28 +1103,6 @@
       "resolved_at": null
     },
     {
-      "market_id": "7494889",
-      "token_id_yes": "681113194397166992177788810512474681405071988341774677373751113486690156544",
-      "question": "Will Bitcoin dip to $50,000 in December?",
-      "end_date": "2027-01-01 05:00:00+00:00",
-      "direction": "BUY YES",
-      "prob_market": 0.205,
-      "prob_model": 0.503,
-      "edge": 0.298,
-      "kelly": 0.1,
-      "confidence": "MEDIUM",
-      "size_usd": 65.2,
-      "price_paid": 0.205,
-      "source_model": "calibration_rf",
-      "prob_external": null,
-      "source_external": null,
-      "opened_at": "2026-12-02T09:13:02.528040+00:00",
-      "status": "OPEN",
-      "outcome": null,
-      "pnl": null,
-      "resolved_at": null
-    },
-    {
       "market_id": "7425149",
       "token_id_yes": "53285801590812088473937511951143876008049094019855533086569341987951108931714",
       "question": "Will the price of Bitcoin be above $56,000 on December 5?",
@@ -1141,6 +1119,28 @@
       "prob_external": null,
       "source_external": null,
       "opened_at": "2026-12-03T11:50:14.128889+00:00",
+      "status": "OPEN",
+      "outcome": null,
+      "pnl": null,
+      "resolved_at": null
+    },
+    {
+      "market_id": "7155711",
+      "token_id_yes": "47706614545383258714180825311762760628376784078387168330226304043373869166501",
+      "question": "US announces end of Iranian blockade by February 28, 2027?",
+      "end_date": "2027-03-01 04:59:00+00:00",
+      "direction": "BUY YES",
+      "prob_market": 0.285,
+      "prob_model": 0.5804,
+      "edge": 0.2954,
+      "kelly": 0.1,
+      "confidence": "MEDIUM",
+      "size_usd": 242.2,
+      "price_paid": 0.285,
+      "source_model": "calibration_rf",
+      "prob_external": null,
+      "source_external": null,
+      "opened_at": "2026-12-04T23:24:12.110275+00:00",
       "status": "OPEN",
       "outcome": null,
       "pnl": null,
@@ -3303,6 +3303,28 @@
       "outcome": 0,
       "pnl": -75.0,
       "resolved_at": "2026-12-03T11:50:09.454243+00:00"
+    },
+    {
+      "market_id": "7494889",
+      "token_id_yes": "681113194397166992177788810512474681405071988341774677373751113486690156544",
+      "question": "Will Bitcoin dip to $50,000 in December?",
+      "end_date": "2027-01-01 05:00:00+00:00",
+      "direction": "BUY YES",
+      "prob_market": 0.205,
+      "prob_model": 0.503,
+      "edge": 0.298,
+      "kelly": 0.1,
+      "confidence": "MEDIUM",
+      "size_usd": 65.2,
+      "price_paid": 0.205,
+      "source_model": "calibration_rf",
+      "prob_external": null,
+      "source_external": null,
+      "opened_at": "2026-12-02T09:13:02.528040+00:00",
+      "status": "RESOLVED",
+      "outcome": 1,
+      "pnl": 252.85,
+      "resolved_at": "2026-12-04T23:24:11.404812+00:00"
     }
   ]
 }
