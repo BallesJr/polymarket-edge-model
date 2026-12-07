@@ -1,5 +1,5 @@
 {
-  "bankroll": 4081.98,
+  "bankroll": 4006.98,
   "initial_bankroll": 10000.0,
   "open_positions": [
     {
@@ -1103,28 +1103,6 @@
       "resolved_at": null
     },
     {
-      "market_id": "7477753",
-      "token_id_yes": "33506129998977313097129777464311852297855981520552060973871725844885551223252",
-      "question": "Will the price of Bitcoin be above $48,000 on December 7?",
-      "end_date": "2026-12-07 17:00:00+00:00",
-      "direction": "BUY YES",
-      "prob_market": 0.2445,
-      "prob_model": 0.5157,
-      "edge": 0.2712,
-      "kelly": 0.1,
-      "confidence": "MEDIUM",
-      "size_usd": 250.0,
-      "price_paid": 0.2445,
-      "source_model": "calibration_rf",
-      "prob_external": null,
-      "source_external": null,
-      "opened_at": "2026-12-05T04:34:15.517626+00:00",
-      "status": "OPEN",
-      "outcome": null,
-      "pnl": null,
-      "resolved_at": null
-    },
-    {
       "market_id": "7494912",
       "token_id_yes": "458754400220804438390000969706488781161892751948839486632912145941163671552",
       "question": "Will Ethereum dip to $900 in December?",
@@ -1207,6 +1185,28 @@
       "prob_external": null,
       "source_external": null,
       "opened_at": "2026-12-07T10:04:03.920698+00:00",
+      "status": "OPEN",
+      "outcome": null,
+      "pnl": null,
+      "resolved_at": null
+    },
+    {
+      "market_id": "7494894",
+      "token_id_yes": "557179880043471760577540685626788517156431510251477802121798474090716069888",
+      "question": "Will Bitcoin dip to $37,500 in December?",
+      "end_date": "2027-01-01 05:00:00+00:00",
+      "direction": "BUY YES",
+      "prob_market": 0.2685,
+      "prob_model": 0.5485,
+      "edge": 0.28,
+      "kelly": 0.1,
+      "confidence": "MEDIUM",
+      "size_usd": 75.0,
+      "price_paid": 0.2685,
+      "source_model": "calibration_rf",
+      "prob_external": null,
+      "source_external": null,
+      "opened_at": "2026-12-07T23:55:51.036076+00:00",
       "status": "OPEN",
       "outcome": null,
       "pnl": null,
@@ -3501,6 +3501,28 @@
       "outcome": 0,
       "pnl": -250.0,
       "resolved_at": "2026-12-07T10:04:02.580536+00:00"
+    },
+    {
+      "market_id": "7477753",
+      "token_id_yes": "33506129998977313097129777464311852297855981520552060973871725844885551223252",
+      "question": "Will the price of Bitcoin be above $48,000 on December 7?",
+      "end_date": "2026-12-07 17:00:00+00:00",
+      "direction": "BUY YES",
+      "prob_market": 0.2445,
+      "prob_model": 0.5157,
+      "edge": 0.2712,
+      "kelly": 0.1,
+      "confidence": "MEDIUM",
+      "size_usd": 250.0,
+      "price_paid": 0.2445,
+      "source_model": "calibration_rf",
+      "prob_external": null,
+      "source_external": null,
+      "opened_at": "2026-12-05T04:34:15.517626+00:00",
+      "status": "RESOLVED",
+      "outcome": 0,
+      "pnl": -250.0,
+      "resolved_at": "2026-12-07T23:55:49.337203+00:00"
     }
   ]
 }
