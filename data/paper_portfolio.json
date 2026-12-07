@@ -1,5 +1,5 @@
 {
-  "bankroll": 4156.98,
+  "bankroll": 4081.98,
   "initial_bankroll": 10000.0,
   "open_positions": [
     {
@@ -1125,28 +1125,6 @@
       "resolved_at": null
     },
     {
-      "market_id": "7581272",
-      "token_id_yes": "64869113345979062242286613258241176876881274516908663907130698783845018887862",
-      "question": "Will Bitcoin dip to $40,000 November 30-December 6?",
-      "end_date": "2026-12-07 05:00:00+00:00",
-      "direction": "BUY YES",
-      "prob_market": 0.296,
-      "prob_model": 0.5947,
-      "edge": 0.2987,
-      "kelly": 0.1,
-      "confidence": "MEDIUM",
-      "size_usd": 250.0,
-      "price_paid": 0.296,
-      "source_model": "calibration_rf",
-      "prob_external": null,
-      "source_external": null,
-      "opened_at": "2026-12-05T21:39:02.813176+00:00",
-      "status": "OPEN",
-      "outcome": null,
-      "pnl": null,
-      "resolved_at": null
-    },
-    {
       "market_id": "7494912",
       "token_id_yes": "458754400220804438390000969706488781161892751948839486632912145941163671552",
       "question": "Will Ethereum dip to $900 in December?",
@@ -1207,6 +1185,28 @@
       "prob_external": null,
       "source_external": null,
       "opened_at": "2026-12-05T21:39:02.821273+00:00",
+      "status": "OPEN",
+      "outcome": null,
+      "pnl": null,
+      "resolved_at": null
+    },
+    {
+      "market_id": "7505509",
+      "token_id_yes": "663677599515648889885933596845485239589757695867063894784755755063279878144",
+      "question": "Will the price of Bitcoin be above $50,000 on December 8?",
+      "end_date": "2026-12-08 17:00:00+00:00",
+      "direction": "BUY YES",
+      "prob_market": 0.2565,
+      "prob_model": 0.5547,
+      "edge": 0.2982,
+      "kelly": 0.1,
+      "confidence": "MEDIUM",
+      "size_usd": 75.0,
+      "price_paid": 0.2565,
+      "source_model": "calibration_rf",
+      "prob_external": null,
+      "source_external": null,
+      "opened_at": "2026-12-07T10:04:03.920698+00:00",
       "status": "OPEN",
       "outcome": null,
       "pnl": null,
@@ -3479,6 +3479,28 @@
       "outcome": 0,
       "pnl": -189.03,
       "resolved_at": "2026-12-05T21:39:02.474604+00:00"
+    },
+    {
+      "market_id": "7581272",
+      "token_id_yes": "64869113345979062242286613258241176876881274516908663907130698783845018887862",
+      "question": "Will Bitcoin dip to $40,000 November 30-December 6?",
+      "end_date": "2026-12-07 05:00:00+00:00",
+      "direction": "BUY YES",
+      "prob_market": 0.296,
+      "prob_model": 0.5947,
+      "edge": 0.2987,
+      "kelly": 0.1,
+      "confidence": "MEDIUM",
+      "size_usd": 250.0,
+      "price_paid": 0.296,
+      "source_model": "calibration_rf",
+      "prob_external": null,
+      "source_external": null,
+      "opened_at": "2026-12-05T21:39:02.813176+00:00",
+      "status": "RESOLVED",
+      "outcome": 0,
+      "pnl": -250.0,
+      "resolved_at": "2026-12-07T10:04:02.580536+00:00"
     }
   ]
 }
