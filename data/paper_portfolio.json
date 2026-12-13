@@ -1,5 +1,5 @@
 {
-  "bankroll": 4739.32,
+  "bankroll": 4664.32,
   "initial_bankroll": 10000.0,
   "open_positions": [
     {
@@ -861,28 +861,6 @@
       "resolved_at": null
     },
     {
-      "market_id": "6364436",
-      "token_id_yes": "106618226234420575464925687803810655149328378581404930412306724975458754634939",
-      "question": "Government shutdown by December 12?",
-      "end_date": "2026-12-13 04:59:00+00:00",
-      "direction": "BUY YES",
-      "prob_market": 0.26,
-      "prob_model": 0.5569,
-      "edge": 0.2969,
-      "kelly": 0.1,
-      "confidence": "MEDIUM",
-      "size_usd": 250.0,
-      "price_paid": 0.26,
-      "source_model": "calibration_rf",
-      "prob_external": null,
-      "source_external": null,
-      "opened_at": "2026-11-23T22:26:20.379374+00:00",
-      "status": "OPEN",
-      "outcome": null,
-      "pnl": null,
-      "resolved_at": null
-    },
-    {
       "market_id": "7179306",
       "token_id_yes": "115360015266054811727227396635125355876031874659250457994909222227823431444532",
       "question": "Howard Lutnick out as Secretary of Commerce by March 31, 2027?",
@@ -1361,6 +1339,28 @@
       "prob_external": null,
       "source_external": null,
       "opened_at": "2026-12-13T01:40:10.975865+00:00",
+      "status": "OPEN",
+      "outcome": null,
+      "pnl": null,
+      "resolved_at": null
+    },
+    {
+      "market_id": "7393476",
+      "token_id_yes": "60334728322755728651948753466407142412171531973247759248865420413821215288990",
+      "question": "Iran full airspace closure by December 15, 2026?",
+      "end_date": "2026-12-16 04:59:00+00:00",
+      "direction": "BUY YES",
+      "prob_market": 0.2805,
+      "prob_model": 0.5643,
+      "edge": 0.2838,
+      "kelly": 0.1,
+      "confidence": "MEDIUM",
+      "size_usd": 75.0,
+      "price_paid": 0.2805,
+      "source_model": "calibration_rf",
+      "prob_external": null,
+      "source_external": null,
+      "opened_at": "2026-12-13T15:12:52.801432+00:00",
       "status": "OPEN",
       "outcome": null,
       "pnl": null,
@@ -3831,6 +3831,28 @@
       "outcome": 1,
       "pnl": 693.4,
       "resolved_at": "2026-12-13T01:40:02.026636+00:00"
+    },
+    {
+      "market_id": "6364436",
+      "token_id_yes": "106618226234420575464925687803810655149328378581404930412306724975458754634939",
+      "question": "Government shutdown by December 12?",
+      "end_date": "2026-12-13 04:59:00+00:00",
+      "direction": "BUY YES",
+      "prob_market": 0.26,
+      "prob_model": 0.5569,
+      "edge": 0.2969,
+      "kelly": 0.1,
+      "confidence": "MEDIUM",
+      "size_usd": 250.0,
+      "price_paid": 0.26,
+      "source_model": "calibration_rf",
+      "prob_external": null,
+      "source_external": null,
+      "opened_at": "2026-11-23T22:26:20.379374+00:00",
+      "status": "RESOLVED",
+      "outcome": 0,
+      "pnl": -250.0,
+      "resolved_at": "2026-12-13T15:12:44.392720+00:00"
     }
   ]
 }
