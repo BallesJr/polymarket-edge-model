@@ -1,5 +1,5 @@
 {
-  "bankroll": 5016.08,
+  "bankroll": 4941.08,
   "initial_bankroll": 10000.0,
   "open_positions": [
     {
@@ -1301,28 +1301,6 @@
       "resolved_at": null
     },
     {
-      "market_id": "7705684",
-      "token_id_yes": "861389082898538998987528216503399501162269968570693799849001828327362658304",
-      "question": "Will the price of Bitcoin be above $46,000 on December 16?",
-      "end_date": "2026-12-16 17:00:00+00:00",
-      "direction": "BUY YES",
-      "prob_market": 0.255,
-      "prob_model": 0.5358,
-      "edge": 0.2808,
-      "kelly": 0.1,
-      "confidence": "MEDIUM",
-      "size_usd": 250.0,
-      "price_paid": 0.255,
-      "source_model": "calibration_rf",
-      "prob_external": null,
-      "source_external": null,
-      "opened_at": "2026-12-15T17:32:52.649010+00:00",
-      "status": "OPEN",
-      "outcome": null,
-      "pnl": null,
-      "resolved_at": null
-    },
-    {
       "market_id": "7580709",
       "token_id_yes": "892782187519361017125008402573723389500086417136005170853790220448994164736",
       "question": "Will Ethereum reach $1,600 in December?",
@@ -1449,6 +1427,28 @@
       "prob_external": null,
       "source_external": null,
       "opened_at": "2026-12-16T08:15:16.333145+00:00",
+      "status": "OPEN",
+      "outcome": null,
+      "pnl": null,
+      "resolved_at": null
+    },
+    {
+      "market_id": "7747354",
+      "token_id_yes": "770025852015764252079501776559189172231276751070780454854180549357205454848",
+      "question": "Will the price of Ethereum be above $1,400 on December 18?",
+      "end_date": "2026-12-18 17:00:00+00:00",
+      "direction": "BUY YES",
+      "prob_market": 0.2,
+      "prob_model": 0.4941,
+      "edge": 0.2941,
+      "kelly": 0.1,
+      "confidence": "MEDIUM",
+      "size_usd": 75.0,
+      "price_paid": 0.2,
+      "source_model": "calibration_rf",
+      "prob_external": null,
+      "source_external": null,
+      "opened_at": "2026-12-16T19:02:06.383907+00:00",
       "status": "OPEN",
       "outcome": null,
       "pnl": null,
@@ -4007,6 +4007,28 @@
       "outcome": 1,
       "pnl": 536.16,
       "resolved_at": "2026-12-16T08:15:07.485872+00:00"
+    },
+    {
+      "market_id": "7705684",
+      "token_id_yes": "861389082898538998987528216503399501162269968570693799849001828327362658304",
+      "question": "Will the price of Bitcoin be above $46,000 on December 16?",
+      "end_date": "2026-12-16 17:00:00+00:00",
+      "direction": "BUY YES",
+      "prob_market": 0.255,
+      "prob_model": 0.5358,
+      "edge": 0.2808,
+      "kelly": 0.1,
+      "confidence": "MEDIUM",
+      "size_usd": 250.0,
+      "price_paid": 0.255,
+      "source_model": "calibration_rf",
+      "prob_external": null,
+      "source_external": null,
+      "opened_at": "2026-12-15T17:32:52.649010+00:00",
+      "status": "RESOLVED",
+      "outcome": 0,
+      "pnl": -250.0,
+      "resolved_at": "2026-12-16T19:02:03.520224+00:00"
     }
   ]
 }
