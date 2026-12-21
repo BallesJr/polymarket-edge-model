@@ -1,5 +1,5 @@
 {
-  "bankroll": 4933.58,
+  "bankroll": 4874.94,
   "initial_bankroll": 10000.0,
   "open_positions": [
     {
@@ -1323,28 +1323,6 @@
       "resolved_at": null
     },
     {
-      "market_id": "7819119",
-      "token_id_yes": "849185349408595364944455792247824428988463108482145578453923818921651077120",
-      "question": "Will the price of Bitcoin be above $48,000 on December 21?",
-      "end_date": "2026-12-21 17:00:00+00:00",
-      "direction": "BUY YES",
-      "prob_market": 0.215,
-      "prob_model": 0.4575,
-      "edge": 0.2425,
-      "kelly": 0.1,
-      "confidence": "MEDIUM",
-      "size_usd": 195.45,
-      "price_paid": 0.215,
-      "source_model": "calibration_rf",
-      "prob_external": null,
-      "source_external": null,
-      "opened_at": "2026-12-15T17:32:52.657039+00:00",
-      "status": "OPEN",
-      "outcome": null,
-      "pnl": null,
-      "resolved_at": null
-    },
-    {
       "market_id": "7404247",
       "token_id_yes": "104016028595519297705612957510458983868787929733911702832017391555518020594912",
       "question": "Iran full airspace closure by February 28, 2027?",
@@ -1471,6 +1449,28 @@
       "prob_external": null,
       "source_external": null,
       "opened_at": "2026-12-21T17:04:07.631345+00:00",
+      "status": "OPEN",
+      "outcome": null,
+      "pnl": null,
+      "resolved_at": null
+    },
+    {
+      "market_id": "7729422",
+      "token_id_yes": "803623866626623428751478526764889387395345182650760971312127210446129201152",
+      "question": "Will Bitcoin reach $50,000 in December?",
+      "end_date": "2027-01-01 05:00:00+00:00",
+      "direction": "BUY YES",
+      "prob_market": 0.255,
+      "prob_model": 0.5506,
+      "edge": 0.2956,
+      "kelly": 0.1,
+      "confidence": "MEDIUM",
+      "size_usd": 58.64,
+      "price_paid": 0.255,
+      "source_model": "calibration_rf",
+      "prob_external": null,
+      "source_external": null,
+      "opened_at": "2026-12-21T23:43:46.417054+00:00",
       "status": "OPEN",
       "outcome": null,
       "pnl": null,
@@ -4117,6 +4117,28 @@
       "outcome": 0,
       "pnl": -250.0,
       "resolved_at": "2026-12-21T17:04:05.620547+00:00"
+    },
+    {
+      "market_id": "7819119",
+      "token_id_yes": "849185349408595364944455792247824428988463108482145578453923818921651077120",
+      "question": "Will the price of Bitcoin be above $48,000 on December 21?",
+      "end_date": "2026-12-21 17:00:00+00:00",
+      "direction": "BUY YES",
+      "prob_market": 0.215,
+      "prob_model": 0.4575,
+      "edge": 0.2425,
+      "kelly": 0.1,
+      "confidence": "MEDIUM",
+      "size_usd": 195.45,
+      "price_paid": 0.215,
+      "source_model": "calibration_rf",
+      "prob_external": null,
+      "source_external": null,
+      "opened_at": "2026-12-15T17:32:52.657039+00:00",
+      "status": "RESOLVED",
+      "outcome": 0,
+      "pnl": -195.45,
+      "resolved_at": "2026-12-21T23:43:43.434270+00:00"
     }
   ]
 }
