@@ -1,5 +1,5 @@
 {
-  "bankroll": 5465.43,
+  "bankroll": 5390.43,
   "initial_bankroll": 10000.0,
   "open_positions": [
     {
@@ -1521,28 +1521,6 @@
       "resolved_at": null
     },
     {
-      "market_id": "7926580",
-      "token_id_yes": "761249260950144185170906358363335968841739034718887658017749073931609833472",
-      "question": "Will the price of Bitcoin be above $50,000 on December 26?",
-      "end_date": "2026-12-26 17:00:00+00:00",
-      "direction": "BUY YES",
-      "prob_market": 0.228,
-      "prob_model": 0.4957,
-      "edge": 0.2677,
-      "kelly": 0.1,
-      "confidence": "MEDIUM",
-      "size_usd": 250.0,
-      "price_paid": 0.228,
-      "source_model": "calibration_rf",
-      "prob_external": null,
-      "source_external": null,
-      "opened_at": "2026-12-24T22:19:42.739105+00:00",
-      "status": "OPEN",
-      "outcome": null,
-      "pnl": null,
-      "resolved_at": null
-    },
-    {
       "market_id": "8014227",
       "token_id_yes": "781348225469196986397606844139173534330689864405590508607852413132262604800",
       "question": "Will Bitcoin dip to $46,000 December 21-27?",
@@ -1603,6 +1581,28 @@
       "prob_external": null,
       "source_external": null,
       "opened_at": "2026-12-26T01:55:25.735514+00:00",
+      "status": "OPEN",
+      "outcome": null,
+      "pnl": null,
+      "resolved_at": null
+    },
+    {
+      "market_id": "7909275",
+      "token_id_yes": "647843801065721560656900057729551142947327639230517866550615211256959729664",
+      "question": "Newcastle United FC vs. Manchester City FC: O/U 4.5",
+      "end_date": "2026-12-26 20:00:00+00:00",
+      "direction": "BUY YES",
+      "prob_market": 0.195,
+      "prob_model": 0.4597,
+      "edge": 0.2647,
+      "kelly": 0.1,
+      "confidence": "MEDIUM",
+      "size_usd": 75.0,
+      "price_paid": 0.195,
+      "source_model": "calibration_rf",
+      "prob_external": null,
+      "source_external": null,
+      "opened_at": "2026-12-26T19:13:03.493667+00:00",
       "status": "OPEN",
       "outcome": null,
       "pnl": null,
@@ -4359,6 +4359,28 @@
       "outcome": 0,
       "pnl": -75.0,
       "resolved_at": "2026-12-26T01:55:22.724625+00:00"
+    },
+    {
+      "market_id": "7926580",
+      "token_id_yes": "761249260950144185170906358363335968841739034718887658017749073931609833472",
+      "question": "Will the price of Bitcoin be above $50,000 on December 26?",
+      "end_date": "2026-12-26 17:00:00+00:00",
+      "direction": "BUY YES",
+      "prob_market": 0.228,
+      "prob_model": 0.4957,
+      "edge": 0.2677,
+      "kelly": 0.1,
+      "confidence": "MEDIUM",
+      "size_usd": 250.0,
+      "price_paid": 0.228,
+      "source_model": "calibration_rf",
+      "prob_external": null,
+      "source_external": null,
+      "opened_at": "2026-12-24T22:19:42.739105+00:00",
+      "status": "RESOLVED",
+      "outcome": 0,
+      "pnl": -250.0,
+      "resolved_at": "2026-12-26T19:13:01.952176+00:00"
     }
   ]
 }
