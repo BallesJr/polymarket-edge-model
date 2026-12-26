@@ -1,5 +1,5 @@
 {
-  "bankroll": 5390.43,
+  "bankroll": 5367.93,
   "initial_bankroll": 10000.0,
   "open_positions": [
     {
@@ -1587,22 +1587,22 @@
       "resolved_at": null
     },
     {
-      "market_id": "7909275",
-      "token_id_yes": "647843801065721560656900057729551142947327639230517866550615211256959729664",
-      "question": "Newcastle United FC vs. Manchester City FC: O/U 4.5",
-      "end_date": "2026-12-26 20:00:00+00:00",
+      "market_id": "7947577",
+      "token_id_yes": "853805980626765622697753156904700256764203706925931302074542854933995061248",
+      "question": "Will the price of Ethereum be above $1,600 on December 27?",
+      "end_date": "2026-12-27 17:00:00+00:00",
       "direction": "BUY YES",
-      "prob_market": 0.195,
-      "prob_model": 0.4597,
-      "edge": 0.2647,
+      "prob_market": 0.2,
+      "prob_model": 0.4897,
+      "edge": 0.2897,
       "kelly": 0.1,
       "confidence": "MEDIUM",
-      "size_usd": 75.0,
-      "price_paid": 0.195,
+      "size_usd": 22.5,
+      "price_paid": 0.2,
       "source_model": "calibration_rf",
       "prob_external": null,
       "source_external": null,
-      "opened_at": "2026-12-26T19:13:03.493667+00:00",
+      "opened_at": "2026-12-26T22:55:07.581597+00:00",
       "status": "OPEN",
       "outcome": null,
       "pnl": null,
@@ -4381,6 +4381,28 @@
       "outcome": 0,
       "pnl": -250.0,
       "resolved_at": "2026-12-26T19:13:01.952176+00:00"
+    },
+    {
+      "market_id": "7909275",
+      "token_id_yes": "647843801065721560656900057729551142947327639230517866550615211256959729664",
+      "question": "Newcastle United FC vs. Manchester City FC: O/U 4.5",
+      "end_date": "2026-12-26 20:00:00+00:00",
+      "direction": "BUY YES",
+      "prob_market": 0.195,
+      "prob_model": 0.4597,
+      "edge": 0.2647,
+      "kelly": 0.1,
+      "confidence": "MEDIUM",
+      "size_usd": 75.0,
+      "price_paid": 0.195,
+      "source_model": "calibration_rf",
+      "prob_external": null,
+      "source_external": null,
+      "opened_at": "2026-12-26T19:13:03.493667+00:00",
+      "status": "RESOLVED",
+      "outcome": 0,
+      "pnl": -75.0,
+      "resolved_at": "2026-12-26T22:55:07.223991+00:00"
     }
   ]
 }
