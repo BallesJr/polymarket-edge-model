@@ -1,5 +1,5 @@
 {
-  "bankroll": 5487.93,
+  "bankroll": 5465.43,
   "initial_bankroll": 10000.0,
   "open_positions": [
     {
@@ -1411,28 +1411,6 @@
       "resolved_at": null
     },
     {
-      "market_id": "7657955",
-      "token_id_yes": "584648851795618115196850561985502805223420384802511228606436125841094082560",
-      "question": "Will Spotify's top song on Christmas 2026 be 'All I Want For Christmas Is You'?",
-      "end_date": "2026-12-26 04:59:00+00:00",
-      "direction": "BUY YES",
-      "prob_market": 0.34,
-      "prob_model": 0.6345,
-      "edge": 0.2945,
-      "kelly": 0.1,
-      "confidence": "MEDIUM",
-      "size_usd": 75.0,
-      "price_paid": 0.34,
-      "source_model": "calibration_rf",
-      "prob_external": null,
-      "source_external": null,
-      "opened_at": "2026-12-21T17:04:07.631345+00:00",
-      "status": "OPEN",
-      "outcome": null,
-      "pnl": null,
-      "resolved_at": null
-    },
-    {
       "market_id": "7370256",
       "token_id_yes": "58101132499070465072583327646964606274872297839516833344780934190445547934343",
       "question": "US-Iran Hormuz Agreement by March 31, 2027?",
@@ -1603,6 +1581,28 @@
       "prob_external": null,
       "source_external": null,
       "opened_at": "2026-12-25T09:41:14.223423+00:00",
+      "status": "OPEN",
+      "outcome": null,
+      "pnl": null,
+      "resolved_at": null
+    },
+    {
+      "market_id": "8000361",
+      "token_id_yes": "828215123322550414954353557041762809575297563196848606232271430730198810624",
+      "question": "McEntee's Republican nomination odds hit 15% by March 31?",
+      "end_date": "2027-04-01 03:59:00+00:00",
+      "direction": "BUY YES",
+      "prob_market": 0.165,
+      "prob_model": 0.458,
+      "edge": 0.293,
+      "kelly": 0.1,
+      "confidence": "MEDIUM",
+      "size_usd": 22.5,
+      "price_paid": 0.165,
+      "source_model": "calibration_rf",
+      "prob_external": null,
+      "source_external": null,
+      "opened_at": "2026-12-26T01:55:25.735514+00:00",
       "status": "OPEN",
       "outcome": null,
       "pnl": null,
@@ -4337,6 +4337,28 @@
       "outcome": 1,
       "pnl": 171.32,
       "resolved_at": "2026-12-25T09:41:11.193538+00:00"
+    },
+    {
+      "market_id": "7657955",
+      "token_id_yes": "584648851795618115196850561985502805223420384802511228606436125841094082560",
+      "question": "Will Spotify's top song on Christmas 2026 be 'All I Want For Christmas Is You'?",
+      "end_date": "2026-12-26 04:59:00+00:00",
+      "direction": "BUY YES",
+      "prob_market": 0.34,
+      "prob_model": 0.6345,
+      "edge": 0.2945,
+      "kelly": 0.1,
+      "confidence": "MEDIUM",
+      "size_usd": 75.0,
+      "price_paid": 0.34,
+      "source_model": "calibration_rf",
+      "prob_external": null,
+      "source_external": null,
+      "opened_at": "2026-12-21T17:04:07.631345+00:00",
+      "status": "RESOLVED",
+      "outcome": 0,
+      "pnl": -75.0,
+      "resolved_at": "2026-12-26T01:55:22.724625+00:00"
     }
   ]
 }
