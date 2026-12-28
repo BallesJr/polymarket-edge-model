@@ -1,5 +1,5 @@
 {
-  "bankroll": 5361.18,
+  "bankroll": 5338.68,
   "initial_bankroll": 10000.0,
   "open_positions": [
     {
@@ -1521,28 +1521,6 @@
       "resolved_at": null
     },
     {
-      "market_id": "8014227",
-      "token_id_yes": "781348225469196986397606844139173534330689864405590508607852413132262604800",
-      "question": "Will Bitcoin dip to $46,000 December 21-27?",
-      "end_date": "2026-12-28 05:00:00+00:00",
-      "direction": "BUY YES",
-      "prob_market": 0.215,
-      "prob_model": 0.4758,
-      "edge": 0.2608,
-      "kelly": 0.1,
-      "confidence": "MEDIUM",
-      "size_usd": 75.0,
-      "price_paid": 0.215,
-      "source_model": "calibration_rf",
-      "prob_external": null,
-      "source_external": null,
-      "opened_at": "2026-12-24T22:19:42.742761+00:00",
-      "status": "OPEN",
-      "outcome": null,
-      "pnl": null,
-      "resolved_at": null
-    },
-    {
       "market_id": "3956999",
       "token_id_yes": "100893801212065551849220348131754372174091393034259740549965193637956581284308",
       "question": "Will OpenAI IPO by March 31 2027?",
@@ -1603,6 +1581,28 @@
       "prob_external": null,
       "source_external": null,
       "opened_at": "2026-12-27T20:51:24.580387+00:00",
+      "status": "OPEN",
+      "outcome": null,
+      "pnl": null,
+      "resolved_at": null
+    },
+    {
+      "market_id": "7565272",
+      "token_id_yes": "750891145000814149618898993532678099739901427899839594821930751374009565184",
+      "question": "Will Manchester United be in the Premier League relegation zone on December 31, 2026?",
+      "end_date": "2027-01-01 04:59:00+00:00",
+      "direction": "BUY YES",
+      "prob_market": 0.21,
+      "prob_model": 0.5031,
+      "edge": 0.2931,
+      "kelly": 0.1,
+      "confidence": "MEDIUM",
+      "size_usd": 22.5,
+      "price_paid": 0.21,
+      "source_model": "calibration_rf",
+      "prob_external": null,
+      "source_external": null,
+      "opened_at": "2026-12-28T07:06:39.520553+00:00",
       "status": "OPEN",
       "outcome": null,
       "pnl": null,
@@ -4425,6 +4425,28 @@
       "outcome": 0,
       "pnl": -22.5,
       "resolved_at": "2026-12-27T20:51:24.225471+00:00"
+    },
+    {
+      "market_id": "8014227",
+      "token_id_yes": "781348225469196986397606844139173534330689864405590508607852413132262604800",
+      "question": "Will Bitcoin dip to $46,000 December 21-27?",
+      "end_date": "2026-12-28 05:00:00+00:00",
+      "direction": "BUY YES",
+      "prob_market": 0.215,
+      "prob_model": 0.4758,
+      "edge": 0.2608,
+      "kelly": 0.1,
+      "confidence": "MEDIUM",
+      "size_usd": 75.0,
+      "price_paid": 0.215,
+      "source_model": "calibration_rf",
+      "prob_external": null,
+      "source_external": null,
+      "opened_at": "2026-12-24T22:19:42.742761+00:00",
+      "status": "RESOLVED",
+      "outcome": 0,
+      "pnl": -75.0,
+      "resolved_at": "2026-12-28T07:06:37.994184+00:00"
     }
   ]
 }
